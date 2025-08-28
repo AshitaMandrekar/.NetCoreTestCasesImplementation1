@@ -1,0 +1,17 @@
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\Services.csproj.AssemblyReference.cache
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\Services.GeneratedMSBuildEditorConfig.editorconfig
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\Services.AssemblyInfoInputs.cache
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\Services.AssemblyInfo.cs
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\Services.csproj.CoreCompileInputs.cache
+E:\.Net Core\CrudExample(xUnit)\Services\bin\Debug\net8.0\Services.deps.json
+E:\.Net Core\CrudExample(xUnit)\Services\bin\Debug\net8.0\Services.dll
+E:\.Net Core\CrudExample(xUnit)\Services\bin\Debug\net8.0\Services.pdb
+E:\.Net Core\CrudExample(xUnit)\Services\bin\Debug\net8.0\Entities.dll
+E:\.Net Core\CrudExample(xUnit)\Services\bin\Debug\net8.0\ServiceContracts.dll
+E:\.Net Core\CrudExample(xUnit)\Services\bin\Debug\net8.0\ServiceContracts.pdb
+E:\.Net Core\CrudExample(xUnit)\Services\bin\Debug\net8.0\Entities.pdb
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\Services.csproj.Up2Date
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\Services.dll
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\refint\Services.dll
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\Services.pdb
+E:\.Net Core\CrudExample(xUnit)\Services\obj\Debug\net8.0\ref\Services.dll
